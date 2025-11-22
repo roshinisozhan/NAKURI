@@ -1,0 +1,2 @@
+# NAKURI
+Nakuri application functionality
